@@ -3,8 +3,8 @@
 
 <!-- Basic Introduction -->
 <div align="center">
-  <h1>👋 Hi, I'm a Full Stack Developer</h1>
-  <h3>🚀 Passionate about building scalable applications with Java, Spring Boot, React, and modern technologies</h3>
+  <h1>👋 Hi, Not a regular Tech guy </h1>
+  <h3>🚀 Building things which i'm curious about</h3>
   
   <p>
     <img src="https://img.shields.io/badge/Focus-Backend%20Development-blue?style=flat-square" alt="Backend Focus" />
@@ -15,11 +15,6 @@
 
 <br/>
 
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
 
 <br/>
 
