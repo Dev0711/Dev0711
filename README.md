@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I’m Dev Oza 👋</h1>
 <p align="center"><strong>Full-stack developer · Java, Spring Boot & React</strong></p>
 
-I build Java microservices and React interfaces. I’m especially interested in how services communicate as they scale, and I like building tools that make complex processes easier to follow.
+I build backend services with Java and Spring Boot and web interfaces with React. I’m especially interested in how distributed systems handle failures and how services share data as they scale.
 
 ## Open source
 
@@ -9,17 +9,28 @@ I build Java microservices and React interfaces. I’m especially interested in 
 
 I fixed a bug that cleared the last-name filter when users changed pages in owner search results. I updated the Thymeleaf pagination links to keep the filter in place and added a regression test.
 
-## Tech stack
+## Technologies & tools
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Java, TypeScript, JavaScript, Python |
-| **Backend** | Spring Boot, Spring MVC, Spring Security, Node.js, Express.js |
-| **Frontend** | React, Redux, Material UI, Bootstrap, Thymeleaf |
-| **Databases & search** | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch |
-| **Messaging & streaming** | Apache Kafka, RabbitMQ, Apache Pulsar |
-| **Cloud & DevOps** | AWS, Google Cloud, Docker, Kubernetes, Terraform, Jenkins |
-| **Tools** | Git, Maven, Postman, IntelliJ IDEA, VS Code, Jira |
+**Languages & frameworks**
+
+<img height="38" src="https://skillicons.dev/icons?i=java,spring,python,js,ts,react,nodejs,express" alt="Java, Spring, Python, JavaScript, TypeScript, React, Node.js, Express" />
+
+**Databases & messaging**
+
+<img height="38" src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch,kafka,rabbitmq" alt="MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ" />
+
+**Cloud & DevOps**
+
+<img height="38" src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,jenkins,git,maven" alt="AWS, Google Cloud, Docker, Kubernetes, Terraform, Jenkins, Git, Maven" />
+
+<details>
+<summary>More frameworks and tools</summary>
+
+- **Backend** · Spring Boot, Spring MVC, Spring Security, Apache Pulsar
+- **UI** · Redux, Material UI, Bootstrap, Thymeleaf
+- **Development** · Postman, IntelliJ IDEA, VS Code, Jira
+
+</details>
 
 ## GitHub activity
 
