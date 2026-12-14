@@ -3,12 +3,23 @@
 
 I build Java microservices and React interfaces. I’m especially interested in how services communicate as they scale, and I like building tools that make complex processes easier to follow.
 
+## Open source
+
+**Spring Petclinic** · [PR #2765](https://github.com/spring-projects/spring-petclinic/pull/2765) · **Merged**
+
+I fixed a bug that cleared the last-name filter when users changed pages in owner search results. I updated the Thymeleaf pagination links to keep the filter in place and added a regression test.
+
 ## Tech stack
 
-- **Backend** · `Java` `Spring Boot` `Spring Security`
-- **Frontend** · `TypeScript` `React` `Redux`
-- **Data & messaging** · `PostgreSQL` `Redis` `Kafka`
-- **Infrastructure** · `Docker` `Kubernetes` `AWS`
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Java, TypeScript, JavaScript, Python |
+| **Backend** | Spring Boot, Spring MVC, Spring Security, Node.js, Express.js |
+| **Frontend** | React, Redux, Material UI, Bootstrap, Thymeleaf |
+| **Databases & search** | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch |
+| **Messaging & streaming** | Apache Kafka, RabbitMQ, Apache Pulsar |
+| **Cloud & DevOps** | AWS, Google Cloud, Docker, Kubernetes, Terraform, Jenkins |
+| **Tools** | Git, Maven, Postman, IntelliJ IDEA, VS Code, Jira |
 
 ## GitHub activity
 
