@@ -3,6 +3,11 @@
 
 I build backend services with Java and Spring Boot and web interfaces with React. I’m especially interested in how distributed systems handle failures and how services share data as they scale.
 
+## Current focus
+
+- Designing reliable backend services and distributed systems.
+- Exploring AI workflows and developer automation.
+
 ## Open source
 
 **Spring Petclinic** · [PR #2765](https://github.com/spring-projects/spring-petclinic/pull/2765) · **Merged**
