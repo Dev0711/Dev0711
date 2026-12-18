@@ -33,7 +33,6 @@ I fixed a bug that cleared the last-name filter when users changed pages in owne
 
 - **Backend** · Spring Boot, Spring MVC, Spring Security, Apache Pulsar
 - **UI** · Redux, Material UI, Bootstrap, Thymeleaf
-- **Development** · Postman, IntelliJ IDEA, VS Code, Jira
 
 </details>
 
